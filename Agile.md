@@ -9,4 +9,4 @@ Follow next link in order to check the current progress
 
 Follow next link in order to discover further information about the project's state
 
-[Slack Team](https://zaratech.slack.com/messages/public-url-shortener/)
+[Slack Team](https://zaratech.slack.com/)

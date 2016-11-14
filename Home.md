@@ -4,6 +4,9 @@ The first step is setting up git. This is a _git_ repository. First, you’ll ne
 
 Install _git_. Next, in your console type
 
+    $ git config --global user.name "Your real Here"
+    $ git config --global user.email "your_email@youremail.com"
+    $ git config user.email "your_email@youremail.com"
     $ git config --global push.default simple
 
 # Fork this repository

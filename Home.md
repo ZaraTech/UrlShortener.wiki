@@ -6,7 +6,6 @@ Install _git_. Next, in your console type
 
     $ git config --global user.name "Your real Here"
     $ git config --global user.email "your_email@youremail.com"
-    $ git config user.email "your_email@youremail.com"
     $ git config --global push.default simple
 
 # Fork this repository
@@ -18,6 +17,7 @@ Next you need to clone it locally. Run following commands in order to do so
     $ git clone https://github.com/your-github-username/UrlShortener
     $ cd UrlShortener
     $ git remote add upstream https://github.com/ZaraTech/UrlShortener.git
+    $ git config user.email "your_email@youremail.com"
 
 
 # Keep synced this repository

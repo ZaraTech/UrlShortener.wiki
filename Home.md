@@ -41,3 +41,32 @@ First add your changes into your local repository
 And then push them to your online repository in **GitHub**
 
     $ git push
+
+
+# Reset Changes
+
+First reset the branch's head 
+
+    $ git reset --hard
+
+And then remove any untracked files and directories
+
+    $ git clean -f -d
+
+
+# Ignore metadata
+
+First add the name of the file or directory to the .gitignore file
+
+    [...]
+    ignored_file
+    ignored_dir/
+    [...]
+
+**Note the slash after the directory name**
+
+
+If you previously commited those files/directories, you must remove them from the git cache
+
+    $ git rm -r --cached ignored_file/dir
+

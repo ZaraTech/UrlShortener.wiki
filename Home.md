@@ -56,7 +56,7 @@ And then remove any untracked files and directories
 
 # Ignore metadata
 
-First add the name of the file or directory to the .gitignore file
+First add the name of the file or directory to the **_.gitignore_** file
 
     [...]
     ignored_file

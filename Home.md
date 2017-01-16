@@ -1,6 +1,6 @@
 # Set up Git
 
-The first step is setting up git. This is a _git_ repository. First, you’ll need to sign up for an account on (GitHub.com)[https://github.com/]. Let's imagine that you account is named `your-github-username`.
+The first step is setting up git. This is a _git_ repository. First, you’ll need to sign up for an account on [GitHub.com](https://github.com/). Let's imagine that you account is named `your-github-username`.
 
 Install _git_. Next, in your console type
 
